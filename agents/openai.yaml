@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis-check-score"
+  short_description: "按四项量表生成可视化评分表，逐笔定位原文并说明扣分原因、修改和复评条件"
+  default_prompt: "用 $papercheck 审核这份学位论文。请用表格展示得分与扣分，逐项定位原文，写明修改逻辑和复评标准。"
