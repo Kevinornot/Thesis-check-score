@@ -1,0 +1,2 @@
+# Only the optional PNG renderer needs Pillow.
+Pillow>=10.0
